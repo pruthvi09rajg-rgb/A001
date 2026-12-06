@@ -1,0 +1,15 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Link Coming Soon</title>
+    <!-- When ready, uncomment and replace the URL below: -->
+    <!-- <meta http-equiv="refresh" content="0; url=https://example.com" /> -->
+  </head>
+  <body style="font-family: sans-serif; text-align: center; padding: 40px;">
+    <h2>Coming Soon</h2>
+    <p>This QR destination hasn't been connected yet. Check back soon.</p>
+  </body>
+</html>
